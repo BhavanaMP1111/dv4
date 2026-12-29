@@ -1,0 +1,6 @@
+4 - tooth click on province , geographic role  : state province , move province to detail . Then right click on map - edit locations - canada . Drag year to filters keep only 2018. 
+
+Sheet 2 - drag year to columns, expenditure to rows . Province to detail . Colors
+
+Story - 
+Dashboard
